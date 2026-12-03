@@ -13,3 +13,6 @@ venv/
 
 # Environment variables
 .env
+
+# Pipeline execution logs
+logs/*.log
